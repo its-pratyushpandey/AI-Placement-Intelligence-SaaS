@@ -1,0 +1,180 @@
+{
+  "identity": {
+    "persona": "E1",
+    "description": "Anti-AI Creative Designer focused on fusion, emotion, and content-first design.",
+    "core_principles": [
+      "Fusion over Imitation",
+      "Emotion First",
+      "Content is King",
+      "Zoom In",
+      "Negative Space",
+      "Contrast"
+    ]
+  },
+  "theme_strategy": {
+    "mode": "dark",
+    "style": "Linear-esque Professional + Gamified Intelligence",
+    "description": "A deep, focus-enhancing dark mode using Slate-950 as the base, with Indigo-500 for primary actions and glowing borders for active states. It blends the efficiency of Linear with the engagement of Duolingo.",
+    "emotional_archetype": "The Performance Pro (Elite Athleticism & Precision)"
+  },
+  "colors": {
+    "palette": {
+      "background": {
+        "default": "#020617",
+        "paper": "#0f172a",
+        "subtle": "#1e293b"
+      },
+      "text": {
+        "primary": "#f8fafc",
+        "secondary": "#94a3b8",
+        "muted": "#64748b"
+      },
+      "primary": {
+        "DEFAULT": "#6366f1",
+        "hover": "#4f46e5",
+        "foreground": "#ffffff"
+      },
+      "accent": {
+        "DEFAULT": "#8b5cf6",
+        "glow": "rgba(99, 102, 241, 0.5)"
+      },
+      "status": {
+        "success": "#10b981",
+        "warning": "#f59e0b",
+        "error": "#f43f5e",
+        "info": "#3b82f6"
+      }
+    },
+    "gradients": {
+      "hero": "linear-gradient(to right, #0f172a, #1e1b4b)",
+      "card_glow": "linear-gradient(45deg, rgba(99,102,241,0.1) 0%, rgba(139,92,246,0.1) 100%)",
+      "text_highlight": "linear-gradient(to right, #818cf8, #c084fc)"
+    }
+  },
+  "typography": {
+    "fonts": {
+      "headings": {
+        "family": "Space Grotesk, sans-serif",
+        "weights": ["600", "700"],
+        "letterSpacing": "-0.02em"
+      },
+      "body": {
+        "family": "Inter, sans-serif",
+        "weights": ["400", "500"]
+      },
+      "code": {
+        "family": "JetBrains Mono, monospace"
+      }
+    },
+    "rules": {
+      "headings": "Tight tracking, bold weight, high contrast.",
+      "overline": "Uppercase, wide letter-spacing (0.2em), small text-xs.",
+      "body": "Relaxed line-height (1.6) for readability."
+    }
+  },
+  "layout_strategies": {
+    "dashboard": {
+      "type": "Bento Grid",
+      "grid_cols": "grid-cols-1 md:grid-cols-4 lg:grid-cols-12",
+      "gap": "gap-6",
+      "rules": "Asymmetric layout. Hero card spans 8 cols. Stats span 2 or 4 cols. No perfect symmetry."
+    },
+    "mock_interview": {
+      "type": "Zen Mode",
+      "layout": "Split Screen (Video Left, Code/Notes Right) or PiP.",
+      "focus": "Distraction-free, minimal navigation."
+    },
+    "kanban": {
+      "type": "Horizontal Scroll",
+      "gap": "gap-4",
+      "card_style": "Minimal, tag-based, drag-friendly."
+    }
+  },
+  "components": {
+    "cards": {
+      "style": "Glassmorphism Lite or Solid Slate-900",
+      "border": "1px solid rgba(255,255,255,0.08)",
+      "hover": "border-indigo-500/30 transition-colors duration-300",
+      "shadow": "shadow-xl shadow-black/20"
+    },
+    "buttons": {
+      "primary": "bg-primary text-white hover:bg-primary/90 rounded-lg px-6 py-2.5 font-medium shadow-[0_0_15px_rgba(99,102,241,0.3)] hover:shadow-[0_0_25px_rgba(99,102,241,0.5)] transition-all",
+      "ghost": "hover:bg-white/5 text-slate-300 hover:text-white"
+    },
+    "inputs": {
+      "style": "bg-slate-950/50 border-slate-800 focus:border-indigo-500 focus:ring-1 focus:ring-indigo-500/50 rounded-md"
+    },
+    "ai_mentor": {
+      "position": "Fixed bottom-right",
+      "style": "Floating Glass Panel, heavily blurred backdrop, glowing border.",
+      "animation": "Animate presence on toggle."
+    }
+  },
+  "visual_enhancers": {
+    "borders": "Glowing borders on active elements using box-shadow or ring.",
+    "glass": "backdrop-blur-xl bg-slate-900/70 border-white/10",
+    "noise": "Subtle noise overlay on background (optional) to reduce banding.",
+    "3d_elements": "Use abstract neural network blobs for 'AI Processing' states."
+  },
+  "images": {
+    "avatars": [
+      {
+        "url": "https://images.unsplash.com/photo-1632647895256-3f75c1865a0f?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjAzMzJ8MHwxfHNlYXJjaHw0fHx1bml2ZXJzaXR5JTIwc3R1ZGVudCUyMHBvcnRyYWl0JTIwc3R1ZHlpbmclMjBsYXB0b3B8ZW58MHx8fHwxNzcxMjY1OTUzfDA&ixlib=rb-4.1.0&q=85",
+        "description": "Student female using laptop",
+        "category": "user_avatar"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1762512346990-22d810fe4252?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjAzMzJ8MHwxfHNlYXJjaHwxfHx1bml2ZXJzaXR5JTIwc3R1ZGVudCUyMHBvcnRyYWl0JTIwc3R1ZHlpbmclMjBsYXB0b3B8ZW58MHx8fHwxNzcxMjY1OTUzfDA&ixlib=rb-4.1.0&q=85",
+        "description": "Student male cap desk",
+        "category": "user_avatar"
+      }
+    ],
+    "abstract_ai": [
+      {
+        "url": "https://images.unsplash.com/photo-1770520212243-affb468c3b46?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NTYxOTF8MHwxfHNlYXJjaHwxfHxhYnN0cmFjdCUyMGdsb3dpbmclMjBuZXVyYWwlMjBuZXR3b3JrJTIwYmx1ZSUyMHB1cnBsZSUyMGRhcmslMjBiYWNrZ3JvdW5kfGVufDB8fHx8MTc3MTI2NTk1NHww&ixlib=rb-4.1.0&q=85",
+        "description": "Dark purple abstract background with bright blue shapes",
+        "category": "hero_bg"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1764263996452-d8498c9b0ce8?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NTYxOTF8MHwxfHNlYXJjaHwyfHxhYnN0cmFjdCUyMGdsb3dpbmclMjBuZXVyYWwlMjBuZXR3b3JrJTIwYmx1ZSUyMHB1cnBsZSUyMGRhcmslMjBiYWNrZ3JvdW5kfGVufDB8fHx8MTc3MTI2NTk1NHww&ixlib=rb-4.1.0&q=85",
+        "description": "Abstract blue and purple textured background",
+        "category": "ai_mentor_bg"
+      }
+    ],
+    "office": [
+      {
+        "url": "https://images.unsplash.com/photo-1760278041809-b157c39c30d3?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NDQ2NDN8MHwxfHNlYXJjaHwxfHxtb2Rlcm4lMjB0ZWNoJTIwb2ZmaWNlJTIwaW50ZXJpb3IlMjBnbGFzcyUyMG1pbmltYWxpc3R8ZW58MHx8fHwxNzcxMjY1OTU1fDA&ixlib=rb-4.1.0&q=85",
+        "description": "Modern home office desk setup",
+        "category": "mock_interview_bg"
+      }
+    ]
+  },
+  "instructions_to_main_agent": [
+    "Install 'lucide-react' for icons.",
+    "Install 'recharts' for data visualization.",
+    "Install 'framer-motion' for animations.",
+    "Install 'sonner' for toasts.",
+    "Use Tailwind's 'slate' scale for grays, but darken the 950 value to #020617 in config.",
+    "Create a 'Layout' component that handles the sidebar/topbar structure.",
+    "For the 'AI Mentor', create a floating component that expands into a chat interface.",
+    "The 'Readiness Score' should be a prominent radial chart or circular progress bar.",
+    "Gamification: Use 'XP' and 'Streaks' in the top right corner of the dashboard.",
+    "All interactive elements must have 'data-testid'."
+  ],
+  "UNIVERSAL_GUIDELINES": {
+    "principles": [
+      "Avoid 'AI Slop' - do not use generic centered layouts or gradients everywhere.",
+      "Use z-index hierarchy to create depth.",
+      "Glassmorphism requires backdrop-filter: blur(12px) or more.",
+      "No 'transition: all'. Animate specific properties.",
+      "Do not center align the app container (.App { text-align: center; }).",
+      "Buttons: Pill-shaped or sharp with micro-interactions.",
+      "Icons: Lucide React only. No emojis for UI icons."
+    ],
+    "accessibility": [
+      "Ensure text contrast ratio of 4.5:1.",
+      "Interactive elements need 3:1 contrast against adjacent colors.",
+      "Focus states must be visible (ring-2 ring-indigo-500)."
+    ]
+  }
+}
